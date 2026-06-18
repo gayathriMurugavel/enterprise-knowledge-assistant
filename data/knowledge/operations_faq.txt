@@ -1,0 +1,10 @@
+Operations FAQ
+
+Q: How are production incidents escalated?
+A: P1 incidents are escalated immediately to on-call manager and incident commander.
+
+Q: Where are authentication standards defined?
+A: Authentication standards are defined in the Security Access Policy.
+
+Q: Is VPN required for remote access?
+A: Yes, VPN is mandatory for remote access.
